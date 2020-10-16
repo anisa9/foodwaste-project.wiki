@@ -60,6 +60,8 @@ Considering the feedback from paper prototype 1 and reflecting back on user rese
 
 ### Evaluation Results & Feedback
 
+Overall, users were positive towards the iterations made from the previous round, however with the added household comparison and post feature there were mixed feedback. Some users
+
 Link to evaluation results: https://github.com/anisa9/foodwaste-project/blob/master/Low-Fidelity%20Prototypes/Paper%20Prototype%202%20Evaluation%20Results.pdf
 
 ### Changes to be made in response
