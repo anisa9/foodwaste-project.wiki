@@ -9,8 +9,8 @@
  * [Low-fidelity Prototypes](https://github.com/anisa9/foodwaste-project/wiki/Low-fidelity-prototypes)
 * [Medium-Fidelity Prototype ](https://github.com/anisa9/foodwaste-project/wiki/Medium-Fidelity-Prototype)
  *  [High-Fidelity Prototype](https://github.com/anisa9/foodwaste-project/wiki/High-Fidelity-Prototype)
-
-
+* [Design for Location Framework](https://github.com/anisa9/foodwaste-project/wiki/Design-for-Location-Framework)
+* [Application of Social & Mobile Theory](https://github.com/anisa9/foodwaste-project/wiki/Social-&-Mobile-Theories)
 ***
 
 
