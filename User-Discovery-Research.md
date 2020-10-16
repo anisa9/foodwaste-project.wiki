@@ -52,6 +52,15 @@ From this, personas were constructed to better understand the user characteristi
 
 The target audience is university students living in share houses, with a focus on the primary user within this group of those who are environmentally conscious and who already want to save food and waste less but find it difficult and need help and want to save money as a benefit.
 
+* Limited food management experience
+* Convenience
+* Responsibility for food purchase and management
+* Spontaneity 
+* Forgetfulness
+* Desire to be more organised
+* Conscious about food waste problems
+* Frequent users of mobile to manage tasks 
+
 
 **insert personas**
 
