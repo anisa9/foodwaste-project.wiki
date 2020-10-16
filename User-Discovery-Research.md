@@ -2,6 +2,8 @@
 
 The following design methods and approaches were carefully chosen and utilised in order to explore the problem and solution space to better understand the user needs and developing the conceptual model. A thorough and broad range of methods allowed for a deep understanding of the user and problem which assisted in informing concept designs and prototypes. The artefacts created from these methods became a point of continual reference for decision making.
 
+**Link to User Research Board: **
+
 ## Interview
 Semi-structured initial interviews were conducted to discover personal experiences of young university students living in share houses to better understand everyday habits that lead to food waste. 
 
@@ -14,7 +16,8 @@ Video observations were conducted to better understand food waste, storage and c
 ## Questionnaire
 To build on the insights gathered from the interviews and observations, a questionnaire was developed to further understand the influence of the social constructs and activities undertaken in the household/kitchen space on food waste and the nature of communication and organisation around storing foods. The questionnaire consisted of open questions and was more of an interview style, in order to gather qualitative data.
 
-Link to Questionnaire:
+Link to Questionnaire: https://docs.google.com/forms/d/e/1FAIpQLSebXdWYmFLUuZwWt1TsjTOMr31C7htEam3OIsQ5WYrh6ROP4w/viewform?usp=sf_link
+
 Link to Questionnaire results:
 
 ## Food Waste Diaries
@@ -32,13 +35,9 @@ To better understand the social constructs of the ecosystem of the kitchen in wh
 ## Affinity Diagram 
 An affinity diagram was constructed using the gathered data from background research, critiques of existing systems, observations, interviews, questionnaire, secondary food waste diaries and photo study to synthesise insights, better understand user behaviours, understand the social circumstances and practices that occur in the kitchen of a share house, establish design directions and develop potential solutions. Throughout the research gathering process the affinity diagram was consistently updated and revised and reflected upon in order to critically identify areas and themes that could be further explored through different methods (e.g. photo study). 
 
-
-Link to Affinity Diagram: **insert link**
-
-**affinity diagram image**
+![affinity diagram ](https://github.com/anisa9/foodwaste-project/blob/master/User%20Research%20%26%20Discovery/affinity%20diagram.png)
 
 ## Key Insights
-
 * Subconscious behaviour of incorrect storage and overbuying
 * Lack of coordination and collaboration among household drove excess food waste
 * Common lack of understanding around food-related concepts
@@ -48,19 +47,26 @@ Link to Affinity Diagram: **insert link**
 * Student lifestyle, shared household and time are common constraints 
 * Unawareness of inventory and inefficient food storage systems where food was primarily forgotten, contributing to expired food 
 
-## Personas
-
+## Personas, Storyboard & User Scenario
 From this, personas were constructed to better understand the user characteristics and guide design decisions so to ensure the solution meets the values and social circumstances of the target user group and their environment. Personas were used to develop a personal character that could be easily related to throughout the process in regard to user needs and motivations. 
+
+The target audience is university students living in share houses, with a focus on the primary user within this group of those who are environmentally conscious and who already want to save food and waste less but find it difficult and need help and want to save money as a benefit.
+
 
 **insert personas**
 
+![storyboard](https://github.com/anisa9/foodwaste-project/blob/master/User%20Research%20%26%20Discovery/storyboard.png)
 
 ## Empathy Map
 After initial user research, an empathy map was developed to identify the everyday challenges and experience from first-person user perspective. This exercise helped to visualise the user’s behaviours and thoughts and revealed data holes in my existing user research. The map helped to categorise and make sense of the research and affinity diagram in one visual reference throughout the design process. From the map, I synthesised the user needs. 
 
+![empathy map](https://github.com/anisa9/foodwaste-project/blob/master/User%20Research%20%26%20Discovery/empathy%20map.png)
 
 ## User Journey Map
 To complement my understanding of user needs and to help in synthesising the research further, I created a user journey map of once when food enters the household to  This allowed me to visualise and grasp the social processes around food storage which provided insight into opportunities a solution could be integrated within the user’s behaviour patterns to address the pain points. It uncovered moments of frustration such as the guilt of throwing food in the bin after is expiry. The map helped to visualise what points a solution could be incorporated in. 
 
+![journey map](https://github.com/anisa9/foodwaste-project/blob/master/User%20Research%20%26%20Discovery/user%20journey%20map.png)
 
 
+## Mind Map
+![mind map](https://github.com/anisa9/foodwaste-project/blob/master/User%20Research%20%26%20Discovery/mind%20map.png)
