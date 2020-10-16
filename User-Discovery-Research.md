@@ -40,7 +40,7 @@ An affinity diagram was constructed using the gathered data from background rese
 ![affinity diagram ](https://github.com/anisa9/foodwaste-project/blob/master/User%20Research%20%26%20Discovery/affinity%20diagram.png)
 
 ## Key Insights
-* Subconscious behaviour of incorrect storage and overbuying
+* Subconscious behaviour of incorrect storage and overbuying, Duplicate purchases
 * Lack of coordination and collaboration among household drove excess food waste
 * Common lack of understanding around food-related concepts
 * Guilt and annoyance of throwing away food, exhibiting the intention-behaviour gap 
@@ -48,6 +48,19 @@ An affinity diagram was constructed using the gathered data from background rese
 * User desire to learn more about food waste and be sustainable – education could reduce waste
 * Student lifestyle, shared household and time are common constraints 
 * Unawareness of inventory and inefficient food storage systems where food was primarily forgotten, contributing to expired food 
+* Lack of communication and coordination between housemates
+* Fridge randomly organised; individual & shared foods
+* Poor awareness & visibility of inventory & housemate’s use plans
+* Ambiguity of expiration dates
+* User needs:
+  * know what's hidden in fridge and use it
+  * save money
+  * minimal effort
+* Key Motivators:
+  * Structure and routine
+  * peer support
+  * accountability
+  * social influence
 
 ## Personas & User Scenario
 From this, personas were constructed to better understand the user characteristics and guide design decisions so to ensure the solution meets the values and social circumstances of the target user group and their environment. Personas were used to develop a personal character that could be easily related to throughout the process in regard to user needs and motivations. 
