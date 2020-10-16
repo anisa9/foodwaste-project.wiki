@@ -47,7 +47,7 @@ An affinity diagram was constructed using the gathered data from background rese
 * Student lifestyle, shared household and time are common constraints 
 * Unawareness of inventory and inefficient food storage systems where food was primarily forgotten, contributing to expired food 
 
-## Personas, Storyboard & User Scenario
+## Personas & User Scenario
 From this, personas were constructed to better understand the user characteristics and guide design decisions so to ensure the solution meets the values and social circumstances of the target user group and their environment. Personas were used to develop a personal character that could be easily related to throughout the process in regard to user needs and motivations. 
 
 The target audience is university students living in share houses, with a focus on the primary user within this group of those who are environmentally conscious and who already want to save food and waste less but find it difficult and need help and want to save money as a benefit.
@@ -64,7 +64,6 @@ The target audience is university students living in share houses, with a focus 
 
 **insert personas**
 
-![storyboard](https://github.com/anisa9/foodwaste-project/blob/master/User%20Research%20%26%20Discovery/storyboard.png)
 
 ## Empathy Map
 After initial user research, an empathy map was developed to identify the everyday challenges and experience from first-person user perspective. This exercise helped to visualise the user’s behaviours and thoughts and revealed data holes in my existing user research. The map helped to categorise and make sense of the research and affinity diagram in one visual reference throughout the design process. From the map, I synthesised the user needs. 
