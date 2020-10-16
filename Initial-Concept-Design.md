@@ -2,6 +2,18 @@
 
 The following sections outline the initial design opportunity and concept with supported rationale based on research.
 
+## Target Audience
+
+The intended audience focuses on university students living in share houses, who are time poor and struggle managing their food as individuals with less time generate more waste. Key insights from the domain research highlighted that younger people, in particular aged 18-24 years are a high wasting group due to their limited experience and education in food management, lack of awareness and knowledge of food wasted. Nonetheless, this group is in the best position to alter their food behaviours and habits. 
+
+User statements from the interviews reflected this behaviour:
+> _“I don't know maybe because in the olden days, it was a bit like you were just it was passed down the generations it was just common knowledge. Now it's not.” ( CIIN0003)_
+>  
+> _“I never learnt. I just threw things away. It's easier to throw in buy new ones start fresh each time.” ( CIIN0003)._
+>  
+> _“But as I am a student, I would sometimes get too busy or maybe lazy to cook. So the meat and vegetables will be left in the fridge and be forgotten.” ( CIIN0002)_
+
+
 ## Initial Design Concept
 
 Considering the domain, the design concept I will be exploring is an interactive food management system that assists consumers in collaboratively tracking their food inventory and consumption within a household and dynamically providing them with information on sustainable food practices through use of gamification, so to support behaviour change. In this manner, a focus on education of sustainable food storage and consumption habits is essential to foster more awareness and coordination of sustainable food practices within a household and improve food literacy around storage and expiration.
