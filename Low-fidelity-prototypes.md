@@ -31,11 +31,13 @@ After iterating the initial concept and reflecting back on the research, I revis
 
 I again created a paper prototype of the interface based on the initial research and tested it with university students living in share houses. This prototype was evaluated to gauge user reactions and thoughts to the concept design. The main aim of user testing this prototype was to determine whether the concept is effectively represented in the interface design and whether students feel the design will improve their coordination and visibility of the hidden food items in their fridge among housemates.
 
-Eight users evaluated the prototype, of which some were remotely conducted (via the Figma link below) and others in-person (physical paper prototype with fridge). The testing session involved users navigating through the interface’s features to assess whether it assisted in the coordination and awareness of food items in the fridge. 
+Nine users evaluated the prototype, of which some were remotely conducted (via the Figma link below) and others in-person (physical paper prototype with fridge). The testing session involved users navigating through the interface’s features to assess whether it assisted in the coordination and awareness of food items in the fridge. 
 
 Link to Paper Prototype: https://www.figma.com/file/oo8ywaH1suHtHRZZja6lxm/DECO3500-Paper-Prototype-2?node-id=0%3A1
 
 Link to Testing Protocol: https://github.com/anisa9/foodwaste-project/blob/master/Low-Fidelity%20Prototypes/Paper%20Prototype%202%20Evaluation%20Protocol.pdf
+
+![prototype in use image](https://github.com/anisa9/foodwaste-project/blob/master/Low-Fidelity%20Prototypes/Paper%20Prototype%202%20-%20in%20use.png)
 
 ### Initial Prototype Sketches
 Considering the feedback from paper prototype 1 and reflecting back on user research, I made some initial sketches of paper prototype 2 (below).
