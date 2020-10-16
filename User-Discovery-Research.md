@@ -4,6 +4,8 @@ The following design methods and approaches were carefully chosen and utilised i
 
 **Link to User Research Board: **
 
+Problem Statement: _Busy university students living with housemates have a hard time keeping track of the perishable food items in their fridge and consuming them before their expiration, resulting in food waste._
+
 ## Interview
 Semi-structured initial interviews were conducted to discover personal experiences of young university students living in share houses to better understand everyday habits that lead to food waste. 
 
