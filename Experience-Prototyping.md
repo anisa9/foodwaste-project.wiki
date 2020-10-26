@@ -50,6 +50,14 @@ o	Validate that changes made from previous iteration to include self-as-other co
 
 Evaluation results can be found here***********************************************
 
+![fridge setup](https://github.com/anisa9/foodwaste-project/blob/master/Experience%20Prototypes/experience%20prototype%202%20setup.png)
+
+_Fridge colour and expiry tag setup (experience prototype 2)_
+
+![expiry text](https://github.com/anisa9/foodwaste-project/blob/master/Experience%20Prototypes/experience%20prototype%201%20expiry%20message.png)
+
+_Example of text message sent to users about expiry (experience prototype part 1)_
+
 
 
 ## Considerations & Changes to be made in Response
