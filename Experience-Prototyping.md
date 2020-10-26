@@ -46,7 +46,10 @@ o	Validate that changes made from previous iteration to include self-as-other co
 1. After a day, discuss with users the impact of the visualisation and comparison – their feelings, thoughts, motivations and next steps.
 
 
-##  Evaluation Results
+##  Evaluation Results & Feedback
 
 Evaluation results can be found here***********************************************
 
+
+
+## Considerations & Changes to be made in Response
