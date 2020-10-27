@@ -18,6 +18,15 @@ The system consists of two core parts:
 
 I have created a paper prototype of the interface which I have begun evaluating and will continue to evaluate the design.
 
+### Standup Presentation
+![](https://github.com/anisa9/foodwaste-project/blob/master/Standup%20Slides/Week%208%20Standup/Standup%20slide%201.png)
+
+![](https://github.com/anisa9/foodwaste-project/blob/master/Standup%20Slides/Week%208%20Standup/standup%20slide%203.png)
+
+![](https://github.com/anisa9/foodwaste-project/blob/master/Standup%20Slides/Week%208%20Standup/standup%20slide%202.png)
+
+![](https://github.com/anisa9/foodwaste-project/blob/master/Standup%20Slides/Week%208%20Standup/standup%20slide%204.png)
+
 ## Feedback
 
 Feedback stated that the concept and where and why I situated the device was justified well.  
