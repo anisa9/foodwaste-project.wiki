@@ -21,6 +21,11 @@ To date, findings from the evaluation included and indicated a need for more foc
 Next, I will finish off evaluating my prototype and then continue to develop the high-fidelity prototype.
 
 
+### Standup Presentation
+
+![](https://github.com/anisa9/foodwaste-project/blob/master/Standup%20Slides/Week%2010%20Standup/standup%20slide%201.png)
+
+![](https://github.com/anisa9/foodwaste-project/blob/master/Standup%20Slides/Week%2010%20Standup/standup%20slide2.png)
 ## Feedback
 
 Feedback evolved around the location of the system being located in the kitchen and on the fridge with the additional mobile app. It was commented that maybe it might be better located in the household member's rooms. Other feedback mentioned the importance of ensuring that the design is evaluated so that it reduces food waste. Are the features achieving the results and aim seeking - addressing social features, domain? The need to evaluate if it reduces food waste and no evaluating the app as such. 
