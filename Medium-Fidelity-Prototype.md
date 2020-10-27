@@ -12,6 +12,11 @@ The Medium-fidelity Prototype can be found [here](https://www.figma.com/file/5Eo
 The evaluation protocol and testing plan can be found [here](https://github.com/anisa9/foodwaste-project/blob/master/Medium%20Fidelity%20Prototype/Medium%20Fidelity%20Prototype%20-%20Testing%20Plan.pdf)
 
 
+### The key screens of the prototype:
+![](https://github.com/anisa9/foodwaste-project/blob/master/Medium%20Fidelity%20Prototype/medium%20fidelity%20prototype%20-%20key%20interface%20screens.png)
+
+
+
 ## Evaluation Results & Insights
 
 
