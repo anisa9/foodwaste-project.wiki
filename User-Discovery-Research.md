@@ -2,9 +2,10 @@
 
 The following design methods and approaches were carefully chosen and utilised in order to explore the problem and solution space to better understand the user needs and developing the conceptual model. A thorough and broad range of methods allowed for a deep understanding of the user and problem which assisted in informing concept designs and prototypes. The artefacts created from these methods became a point of continual reference for decision making.
 
-**Link to User Research Board: **
+**Link to User Research & Discovery Board**: https://miro.com/app/board/o9J_knEpOF8=/
 
-Problem Statement: _Busy university students living with housemates have a hard time keeping track of the perishable food items in their fridge and consuming them before their expiration, resulting in food waste._
+
+**Problem Statement:** _Busy university students living with housemates have a hard time keeping track of the perishable food items in their fridge and consuming them before their expiration, resulting in food waste._
 
 ## Interview
 Semi-structured initial interviews were conducted to discover personal experiences of young university students living in share houses to better understand everyday habits that lead to food waste. 
@@ -18,9 +19,9 @@ Video observations were conducted to better understand food waste, storage and c
 ## Questionnaire
 To build on the insights gathered from the interviews and observations, a questionnaire was developed to further understand the influence of the social constructs and activities undertaken in the household/kitchen space on food waste and the nature of communication and organisation around storing foods. The questionnaire consisted of open questions and was more of an interview style, in order to gather qualitative data.
 
-Link to Questionnaire: https://docs.google.com/forms/d/e/1FAIpQLSebXdWYmFLUuZwWt1TsjTOMr31C7htEam3OIsQ5WYrh6ROP4w/viewform?usp=sf_link
+The Questionnaire can be accessed [here](https://docs.google.com/forms/d/e/1FAIpQLSebXdWYmFLUuZwWt1TsjTOMr31C7htEam3OIsQ5WYrh6ROP4w/viewform?usp=sf_link)
 
-Link to Questionnaire results:
+Link to Questionnaire results:****************************************
 
 ## Food Waste Diaries
 To gather more insight into user behaviours and patterns around the issue of food waste in the household context, food waste diaries were used to track food waste behaviours. The diaries allow to gauge consumption and food use patterns to see where and why the waste occurs. 'Raw' food waste diaries from online sources were used. Along with the food waste diaries, images of the actual food waste provide insight into the patterns of consumption of the users and indicate sources of the problem that the solution can focus on.
