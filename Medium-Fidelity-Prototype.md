@@ -1,5 +1,7 @@
 ## Wireframes
 
+I drew up some wireframes of FridgePrint that considered the evaluation results from the low-fidelity prototype testing. 
+
 ![wireframe](https://github.com/anisa9/foodwaste-project/blob/master/Medium%20Fidelity%20Prototype/medium%20fidelity%20prototype%20wireframe2.png)
 ![wireframe](https://github.com/anisa9/foodwaste-project/blob/master/Medium%20Fidelity%20Prototype/medium%20fidelity%20prototype%20wireframe1.png)
 
