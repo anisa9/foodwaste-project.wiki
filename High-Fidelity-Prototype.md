@@ -1,5 +1,7 @@
 ## High-fidelity prototype
 
+Following iteration, this round FridgePrint began to incorporate functionality of the features outlined. This prototype was then evaluated to assess the interaction experiences FridgePrint aims to foster. 
+
 ### Features & Functionality 
 
 #### HOME PAGE
