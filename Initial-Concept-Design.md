@@ -63,5 +63,12 @@ Considering the social constructs and activities of the space, mobile app with t
 ![concept form](https://github.com/anisa9/foodwaste-project/blob/master/Initial%20Concept%20Design%20Sketches/concept%20form.png)
 
 
-## Requirements
+## Initial Requirements
+
+- Promote coordination among housemates about the inventory.
+- Raise awareness and visibility of fridge items 
+- accessible form and mode that can be interacted with in times and locations where food practices occur so to support existing practice. Integrated into the lifestyle and food practices of users.
+- simplicity and ease of use. Minimal cognitive effort required as there are many processes that revolve around food management and it can be time consuming.
+- Minimal content and text - due to time poor students and busy kitchen environment. Users lack time to read large paragraphs of text which can hinder interaction
+- Motivate users through use of positive and negative reinforcement,  persuasive design and nudges to promote sustainable behaviour change
 
