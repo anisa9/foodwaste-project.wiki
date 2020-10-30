@@ -10,6 +10,9 @@
 ### Interaction & User Guide
 ![](https://github.com/anisa9/foodwaste-project/blob/master/Promotional%20Materials/interaction%20and%20use%20guide.png)
 
+### Video Demo
+Accessed [here](https://youtu.be/TqVuFgwh4_s)
+
 ### Website
 A website was also created, that could be easily shared, to house the prototype and provide information about the concept. The website can be accessed [here](https://anisa33399.wixsite.com/fridgeprint)
 
