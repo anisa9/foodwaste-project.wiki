@@ -95,7 +95,7 @@ _Example of text message sent to users about expiry (experience prototype part 1
 -	Found the coloured tags to be beneficial in improving visibility and awareness of items – however as they were actually in physical fridge it was mentioned some fell off (due to cold), got squashed or hidden at the bottom. Especially the vegetable drawer. This hindered the full effect to be seen. 
 -	Manual labour if locating the coloured sticky notes, writing date on it every time purchased was time consuming as labels continually fell and was difficult to manage. Commented that manual entry off dates was time consuming – need for something more automated
 -	Reflecting on this, it seems that adding labels and writing dates physically to track the items is more consuming as it requires more resources and actions to be taken compared to a simple interface screen with only requires a few taps. 
--	Users commented that they actually used few items sooner than they usual would as they saw the bright pink label. The green and yellow labels were noted to be too pale to identify.
+-	Users commented that they actually used few items sooner than they usual would as they saw the bright pink label. The green and yellow labels were noted to be too pale to identify. They noted they didn't actually really throw away as much food as normal that week.
 -	While users liked the approach of the prototype idea, they noted that it may not be practical to firstly physically write and add paper tags also having physical tags in the fridge – the items pile up and get mixed. They preferred an interface that would display the items in one screen rather than having to go through fridges shelves.
 -	Reflecting on this, could consider recommending to users to organise their shelves in the fridge based on housemate. However, this should not be enforced as earlier from the photo study and user research, different share houses like to organise their fridge in a particular way. Still, FridgePrint uses the common shelving organisation identified to categorise the interface display. 
 
@@ -133,3 +133,6 @@ User 2
 -	
 
 ## Considerations & Changes to be made in Response
+
+Reflecting on the results it aided in justifying the expiry track through use of colour and notifications and also the use of ownership tags collectively in reducing avoidable food waste. It re-emphasised that FridgePrint is incorporating elements that consider user needs and are valued by users. 
+However, from prototype 3 it was observed that the visualisation and data presented did not motivate or have any mentioned benefit to users on reducing food waste as it lacked data and the ability to display progress and tracking. Though, users did mention that a tracking feature would be interesting if implemented effectively as it would make them more aware of the amount of food they throw rather than just merely knowing the single most wasted item - lacked context and relevancy. Therefore, I will consider the types of information and visualisation that would be of more value to users, and to therefore reduce food waste.  
