@@ -33,6 +33,12 @@ I again created a paper prototype of the interface based on the initial research
 
 Nine users evaluated the prototype, of which some were remotely conducted (via the Figma link below) and others in-person (physical paper prototype with fridge). The testing session involved users navigating through the interface’s features to assess whether it assisted in the coordination and awareness of food items in the fridge. 
 
+A combination of think aloud, interview and observation were used. 
+Think aloud was selected as:
+ * users can go into the issues and concerns that are relevant to social and mobile issues. 
+* It is also open-ended so get socially relevant data.
+* as I am evaluating novel aspects that are orientated towards social computing, think aloud covers this well
+
 Link to Paper Prototype: https://www.figma.com/file/oo8ywaH1suHtHRZZja6lxm/DECO3500-Paper-Prototype-2?node-id=0%3A1
 
 Link to Testing Protocol: https://github.com/anisa9/foodwaste-project/blob/master/Low-Fidelity%20Prototypes/Paper%20Prototype%202%20Evaluation%20Protocol.pdf
