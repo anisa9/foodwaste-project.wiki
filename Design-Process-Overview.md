@@ -84,13 +84,14 @@ Following research, my initial concept explored collaboratively tracking fridge 
 ## Experience Prototyping
 
 ## High-Fidelity Prototype
-![](https://github.com/anisa9/foodwaste-project/blob/master/High%20Fidelity%20Prototype/foodprint.png)
 
 Final user testing on this prototype raised minor issues like labelling that needed to be addressed.
 
 ## Proof-of-Concept Prototype
 
-web based 
+
+![](https://github.com/anisa9/foodwaste-project/blob/master/Proof%20of%20Concept%20Prototype/concept%20form2.png)
+
 # Group Workflow & Tasks
 
 Within the group, the design and development of FridgePrint I did independently. Initial research and interview data was shared amongst the group, as relevant. Frequent discussions with members about design and collective research supported my process. 
