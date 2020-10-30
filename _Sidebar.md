@@ -13,7 +13,7 @@
  *  [High-Fidelity Prototype](https://github.com/anisa9/foodwaste-project/wiki/High-Fidelity-Prototype)
 * [Design for Location Framework](https://github.com/anisa9/foodwaste-project/wiki/Design-for-Location-Framework)
 * [Application of Social & Mobile Theory](https://github.com/anisa9/foodwaste-project/wiki/Social-&-Mobile-Theories)
-* [Final Concept Rationale](https://github.com/anisa9/foodwaste-project/wiki/Final-Concept-Rationale)
+* [Final Proof-of-Concept Rationale](https://github.com/anisa9/foodwaste-project/wiki/Final-Concept-Rationale)
 ***
 
 
