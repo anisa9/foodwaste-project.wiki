@@ -2,6 +2,9 @@
 
 The following summarises and collates the justification of the elements of FridgePrint based on the prototyping, user evaluations and research that have occurred throughout the sprints. 
 
+![](https://github.com/anisa9/foodwaste-project/blob/master/Proof%20of%20Concept%20Prototype/proof%20of%20concept%20prototype%20in%20use.png)
+
+_Proof-of-concept Prototype in use_
 
 ## Concept Description 
 
