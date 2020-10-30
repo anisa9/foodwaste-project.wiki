@@ -7,7 +7,7 @@ I drew up some wireframes of FridgePrint that considered the evaluation results 
 
 ## Medium-fidelity Prototype
 
-The medium fidelity prototype was created using Figma.
+The medium fidelity prototype was created using Figma. This enabled me to evaluate the social features - show how FridgePrint would generate social interactions, feedback and rewards.
 
 The Medium-fidelity Prototype can be found [here](https://www.figma.com/file/5EoM6Qwk3NjoFgA3OEOHg3/DECO3500---Medium-Fidelity-Prototype?node-id=0%3A1)
 
