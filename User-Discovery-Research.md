@@ -63,7 +63,7 @@ An affinity diagram was constructed using the gathered data from background rese
   * accountability
   * social influence
 
-## Personas & User Scenario
+## Personas & User Scenarios
 From this, personas were constructed to better understand the user characteristics and guide design decisions so to ensure the solution meets the values and social circumstances of the target user group and their environment. Personas were used to develop a personal character that could be easily related to throughout the process in regard to user needs and motivations. 
 
 The target audience is university students living in share houses, with a focus on the primary user within this group of those who are environmentally conscious and who already want to save food and waste less but find it difficult and need help and want to save money as a benefit.
