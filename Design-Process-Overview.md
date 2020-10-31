@@ -1,6 +1,7 @@
 #  Conference Poster & Promotional Material
 
 ## Conference Poster
+![](https://github.com/anisa9/foodwaste-project/blob/master/Promotional%20Materials/conferance%20poster.png)
 ## Promotional Material
 ### Features Overview Poster
 ![](https://github.com/anisa9/foodwaste-project/blob/master/Promotional%20Materials/core%20features%20poster.png)
