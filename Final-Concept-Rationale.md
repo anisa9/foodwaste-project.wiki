@@ -39,9 +39,9 @@ Users have constantly identified, throughout evaluations and inquiry, that track
 
 User statements from interviews and evaluations highlighted the need of this feature, identifying user experiences with lack of a tracker: 
 
-> _“You don't see it. You don't remember you have it. I only know what I can see. Like the back of the fridge I cannot see.” ( CIIN0003)_
-> _“I will also sometimes think that we have finished something… when I came back, I found 4 uneaten oranges at the bottom of my fridge.” (CIIN0001)_
-> _“…the milk. We open it and then and then we don't realize and it's bad and we throw the whole thing out. we forget they're in the fridge and then we haven't even eaten it and it's in the bin” (CIIN0003)_
+> *  _“You don't see it. You don't remember you have it. I only know what I can see. Like the back of the fridge I cannot see.” ( CIIN0003)_
+> *  _“I will also sometimes think that we have finished something… when I came back, I found 4 uneaten oranges at the bottom of my fridge.” (CIIN0001)_
+> * _“…the milk. We open it and then and then we don't realize and it's bad and we throw the whole thing out. we forget they're in the fridge and then we haven't even eaten it and it's in the bin” (CIIN0003)_
 
 #### Collective effort:
 The kitchen is a social space that has shifts in its social context and the management of food is a collective task that occurs in such an environment. The research and user testing has identified the importance of collective effort and co-motivation in behaviour change and also in the daily activities that occur in such a location. FridgePrint supports the coordination for collective inventory management and communication about food stock through a communal account. In this way, every housemate view and manages the inventory in a shared system, which reflects the nature and social circumstances that occur around the storage, use, organisation and consumption of food in a shared house. Collaborative design is key in reducing food waste as the nature of the context of use of a household and kitchen is collaborative functioning collectively to accomplish tasks as a team – therefore every member should be aware of the status of the household tasks.
