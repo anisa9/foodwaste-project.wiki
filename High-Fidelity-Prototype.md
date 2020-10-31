@@ -2,6 +2,8 @@
 
 Following iteration, this round FridgePrint began to incorporate functionality of the features outlined. This prototype was then evaluated to assess the interaction experiences FridgePrint aims to foster. 
 
+To create an interactive and functional prototype, a web application was created so that it could be accessed on large touch devices (e.g. tablet computers, iPad) that reflect the size of the FridgePrint device that would be attached to the fridge door. 
+
 ### Features & Functionality 
 
 #### HOME PAGE
