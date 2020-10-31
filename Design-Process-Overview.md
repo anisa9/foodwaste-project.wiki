@@ -96,7 +96,9 @@ However, it was highlighted again the lacking in visualisation of progress and a
 ![](https://github.com/anisa9/foodwaste-project/blob/master/Documentation%20Resources/EP.png)
 
 ## High-Fidelity Prototype
-I incorporated functionality to the core features to assess the interaction experience of FridgePrint.
+I incorporated functionality to the core features to assess the interaction experience of FridgePrint. 
+
+![](https://github.com/anisa9/foodwaste-project/blob/master/Documentation%20Resources/HFP.png)
 
 From the previous prototype evaluations and additional research, I created a [high-fidelity prototype](https://github.com/anisa9/foodwaste-project/wiki/High-Fidelity-Prototype) to reassess the foodprint - I integrated a watchlist to display the most wasted (invisible) items for the month, coupled with tracking of the amount of household food-waste against goals. Prioritising these items on a watchlist serves to raise awareness and visibility. These modifications from final evaluations, were found to be valuable in providing social comparison and awareness. 
 
