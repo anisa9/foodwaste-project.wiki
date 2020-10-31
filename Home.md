@@ -1,1 +1,1 @@
-Welcome to the deco3500-eco-co-foodwaste wiki!
+This wiki contains the documentation of Group Eco-co's group member Anisa.
