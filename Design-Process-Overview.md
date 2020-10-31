@@ -23,7 +23,7 @@ The prototype code can be found in the repository [here](https://github.com/anis
 
 ## Instructions
 
-_Note of prototype interaction: a selected handful of leftovers can be added to the system currently. These include cake, taco, chicken noodles, stir fry. _
+_Note of prototype interaction: a selected handful of leftovers can be added to the system currently. These include cake, taco, chicken noodles, stir fry._
 
 #  Summary
 ## Problem Space
