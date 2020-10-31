@@ -21,7 +21,7 @@ To build on the insights gathered from the interviews and observations, a questi
 
 The Questionnaire can be accessed [here](https://docs.google.com/forms/d/e/1FAIpQLSebXdWYmFLUuZwWt1TsjTOMr31C7htEam3OIsQ5WYrh6ROP4w/viewform?usp=sf_link)
 
-Link to Questionnaire results:****************************************
+Questionnaire results can be accessed [here](https://docs.google.com/spreadsheets/d/1eS--vKKQPecX2Eo45FPpOPKtqd1GN4X_WVWFV34eDgM/edit?usp=sharing)
 
 ## Food Waste Diaries
 To gather more insight into user behaviours and patterns around the issue of food waste in the household context, food waste diaries were used to track food waste behaviours. The diaries allow to gauge consumption and food use patterns to see where and why the waste occurs. 'Raw' food waste diaries from online sources were used. Along with the food waste diaries, images of the actual food waste provide insight into the patterns of consumption of the users and indicate sources of the problem that the solution can focus on.
@@ -77,9 +77,10 @@ The target audience is university students living in share houses, with a focus 
 * Conscious about food waste problems
 * Frequent users of mobile to manage tasks 
 
-
-**insert personas**
-
+### Primary Persona
+![](https://github.com/anisa9/foodwaste-project/blob/master/User%20Research%20%26%20Discovery/persona1.png)
+### Secondary Persona
+![](https://github.com/anisa9/foodwaste-project/blob/master/User%20Research%20%26%20Discovery/persona2.png)
 
 ## Empathy Map
 After initial user research, an empathy map was developed to identify the everyday challenges and experience from first-person user perspective. This exercise helped to visualise the user’s behaviours and thoughts and revealed data holes in my existing user research. The map helped to categorise and make sense of the research and affinity diagram in one visual reference throughout the design process. From the map, I synthesised the user needs. 
