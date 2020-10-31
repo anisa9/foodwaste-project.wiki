@@ -137,3 +137,6 @@ However, the fridge device is still key to the interaction, as housemates do not
 
 
 
+## FridgePrint Task Flows
+
+![](https://github.com/anisa9/foodwaste-project/blob/master/Proof%20of%20Concept%20Prototype/prototype%20task%20flows.png)
