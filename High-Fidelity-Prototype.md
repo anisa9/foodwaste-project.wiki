@@ -4,6 +4,8 @@ Following iteration, this round FridgePrint began to incorporate functionality o
 
 To create an interactive and functional prototype, a web application was created so that it could be accessed on large touch devices (e.g. tablet computers, iPad) that reflect the size of the FridgePrint device that would be attached to the fridge door. 
 
+![](https://github.com/anisa9/foodwaste-project/blob/master/Documentation%20Resources/HFP.png)
+
 ### Features & Functionality 
 
 #### HOME PAGE
