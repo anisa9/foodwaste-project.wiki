@@ -89,6 +89,7 @@ In parallel to medium-fidelity development of FridgePrint, I continued to collec
 1.	Expiry Reminders
 2.	Ownership tags
 3.	Household foodprint comparison
+
 Evaluations highlighted positive reactions towards integration of expiry reminders and ownership colour tags in one’s daily activities and it improving visibility and awareness. It was observed the reduction in food waste after implementing these prototypes, where users actually used items sooner than usual and also didn’t duplicate purchases as much, as they were aware of what they owned.
 However, it was highlighted again the lacking in visualisation of progress and amount of food waste information displayed, thus limiting user’s ability to track and compare they food waste behaviours with the household. This was observed to have had little impact and motivation for users due to the type of data presented. Users mentioned that tracking their food waste would provide a source of interest and motivation  as they would be more aware of the actual amount they threw rather just a merely single most wasted item that lacked context and relevancy.
 
