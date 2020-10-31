@@ -11,7 +11,7 @@ In this way I can evaluate the features of the system in the context and locatio
 
 ## Evaluation Protocol and Testing Plan
 
-Testing Plan is summarised below and can be accessed here: *********************
+Testing Plan is summarised below and can be accessed [here](https://github.com/anisa9/foodwaste-project/blob/master/Experience%20Prototypes/Experience%20Prototype%20Testing%20Plan%20%26%20Results.pdf)
 
 
 ### Method
@@ -70,7 +70,7 @@ Below are photos of the food that was found in the fridge spoilt. The users were
 ![](https://github.com/anisa9/foodwaste-project/blob/master/Experience%20Prototypes/experience%20protoyping%20-%20pre-findings.png)
 
 ### Prototype 1 & 2 Setup
-Evaluation results can be found here***********************************************
+Evaluation results can be found [here](https://github.com/anisa9/foodwaste-project/blob/master/Experience%20Prototypes/Experience%20Prototype%20Testing%20Plan%20%26%20Results.pdf)
 
 ![fridge setup](https://github.com/anisa9/foodwaste-project/blob/master/Experience%20Prototypes/experience%20prototype%202%20setup.png)
 
@@ -107,9 +107,9 @@ User 1
 * Most saved: sauce
 * Most fav: Watermelon
 User 2
-* Most wasted: Half a block of cheese from about a month ago
-* Most saved:sauce
-* Most fav: Watermelon
+* Most wasted: almond milk 
+* Most saved: yoghurt
+* Most fav: dates
 
 
 Week 2 (5 days):
@@ -119,10 +119,9 @@ User 1
 * Most fav:Tapioca dessert
 
 User 2
-* Most wasted: passata
-* Most saved : Hummus 
-* Most fav: Tapioca dessert
-
+* Most wasted: mango
+* Most saved : yellow cheese 
+* Most fav: yellow cheese
 
 ### Prototype 3 User Feedback:
 -	When sharing the information with household member and making it apparent what the waste, the user felt a bit responsible and guilty
@@ -130,7 +129,7 @@ User 2
 -	Just knowing one of the foods they wasted the most doesn’t tell me much – what if I wasted multiple items – maybe it should highlight the amount rather than the one I wasted the most, although I do like to know what I did waste more often as that would help to improve on that
 -	Didn’t see benefit of favourite item and felt it was redundant and added no real value to the aim of the system no to the users themselves
 -	Visualisations were mentioned to me more useful, especially if simple as can see progress and track it
--	
+
 
 ## Considerations & Changes to be made in Response
 
