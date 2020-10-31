@@ -1,13 +1,13 @@
 #  Conference Poster & Promotional Material
 
 ## Conference Poster
-
 ## Promotional Material
-### Features Overview
+### Features Overview Poster
+![](https://github.com/anisa9/foodwaste-project/blob/master/Promotional%20Materials/core%20features%20poster.png)
 
 
 ### Interaction & User Guide
-
+![](https://github.com/anisa9/foodwaste-project/blob/master/Promotional%20Materials/interaction%20and%20use%20guide.png)
 ### Video Demo
 Accessed [here](https://youtu.be/TqVuFgwh4_s)
 
@@ -68,13 +68,14 @@ Following an iterative process, I designed FridgePrint.
 
 Following research, my [initial concept](https://github.com/anisa9/foodwaste-project/wiki/Initial-Concept-Design) explored collaboratively tracking fridge inventory with recipe recommendations through gamification. Evaluations highlighted recipe recommendation and gamification elements lacked user value and consideration of social circumstances of sharehouse kitchen space.
 
-![](https://github.com/anisa9/foodwaste-project/blob/master/Initial%20Concept%20Design%20Sketches/initial%20concept%20sketches.png)
-
+![](https://github.com/anisa9/foodwaste-project/blob/master/Documentation%20Resources/initial%20sketches.png)
 ## Low-fidelity Prototypes
 I revised the concept with addition of element of interaction between households and created [low-fidelity prototypes](https://github.com/anisa9/foodwaste-project/wiki/Low-fidelity-prototypes). Evaluations identified that addition of food waste social-comparison and photo-sharing between households complicated FridgePrint and limited potential of coordination and collaboration to reduce food-waste within the household. Ownership colour tags of housemate’s individually owned foods were effective in providing awareness and visibility. 
 
+![](https://github.com/anisa9/foodwaste-project/blob/master/Documentation%20Resources/storyboard.png)
+![](https://github.com/anisa9/foodwaste-project/blob/master/Documentation%20Resources/LFP.png)
 
-![](https://github.com/anisa9/foodwaste-project/blob/master/Low-Fidelity%20Prototypes/Paper%20Prototype%202%20-%20in%20use.png)
+
 ## Medium-Fidelity Prototype
 I added interactivity. I iterated the design based on the low-fidelity prototype evaluations, incorporating voice-recognition for ease of use in a busy kitchen space for adding item. I re-ordered the fridge display to reflect the organisation of an actual fridge, considering social constructs of the kitchen.  ‘Passive’ features, including daily tips, were found redundant and ineffective (not imparting active interaction) in reducing food waste by users were removed. FridgePrint had a spread of approaches that was diffusing the particular problem solving, therefore the ‘other households’ feature was put on a standstill, and I focused on social awareness within the household through self-comparison before augmenting it for this [medium-fidelity prototype](https://github.com/anisa9/foodwaste-project/wiki/Medium-Fidelity-Prototype)
 
@@ -91,6 +92,7 @@ In parallel to medium-fidelity development of FridgePrint, I continued to collec
 Evaluations highlighted positive reactions towards integration of expiry reminders and ownership colour tags in one’s daily activities and it improving visibility and awareness. It was observed the reduction in food waste after implementing these prototypes, where users actually used items sooner than usual and also didn’t duplicate purchases as much, as they were aware of what they owned.
 However, it was highlighted again the lacking in visualisation of progress and amount of food waste information displayed, thus limiting user’s ability to track and compare they food waste behaviours with the household. This was observed to have had little impact and motivation for users due to the type of data presented. Users mentioned that tracking their food waste would provide a source of interest and motivation  as they would be more aware of the actual amount they threw rather just a merely single most wasted item that lacked context and relevancy.
 
+![](https://github.com/anisa9/foodwaste-project/blob/master/Documentation%20Resources/EP.png)
 
 ## High-Fidelity Prototype
 I incorporated functionality to the core features to assess the interaction experience of FridgePrint.
@@ -101,9 +103,11 @@ From the previous prototype evaluations and additional research, I created a [hi
 Final user testing on this prototype raised minor issues like labelling that needed to be addressed.
 
 ## Proof-of-Concept Prototype
+![](https://github.com/anisa9/foodwaste-project/blob/master/Documentation%20Resources/proof-of-concept-screens.png)
 
+![](https://github.com/anisa9/foodwaste-project/blob/master/Documentation%20Resources/form.png)
 
-![](https://github.com/anisa9/foodwaste-project/blob/master/Proof%20of%20Concept%20Prototype/concept%20form2.png)
+![](https://github.com/anisa9/foodwaste-project/blob/master/Documentation%20Resources/proof-of-concept-in-use.png)
 
 # Group Workflow & Tasks
 
