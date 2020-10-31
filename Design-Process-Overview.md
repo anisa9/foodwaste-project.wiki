@@ -101,7 +101,7 @@ I incorporated functionality to the core features to assess the interaction expe
 
 ![](https://github.com/anisa9/foodwaste-project/blob/master/Documentation%20Resources/HFP.png)
 
-From the previous prototype evaluations and additional research, I created a [high-fidelity prototype](https://github.com/anisa9/foodwaste-project/wiki/High-Fidelity-Prototype) to reassess the foodprint - I integrated a watchlist to display the most wasted (invisible) items for the month, coupled with tracking of the amount of household food-waste against goals. Prioritising these items on a watchlist serves to raise awareness and visibility. These modifications from final evaluations, were found to be valuable in providing social comparison and awareness. 
+From the previous prototype evaluations and additional research, I created a [high-fidelity prototype](https://github.com/anisa9/foodwaste-project/wiki/High-Fidelity-Prototype) to reassess the foodprint - I integrated a watchlist to display the most wasted (invisible) foods for the month, coupled with tracking of the amount of household food-waste against goals. Prioritising these items on a watchlist serves to raise awareness and visibility. These modifications from final evaluations, were found to be valuable in providing social comparison and awareness. 
 
 
 Final user testing on this prototype raised minor issues like labelling that needed to be addressed.
