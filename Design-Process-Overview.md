@@ -19,7 +19,7 @@ A website was also created, that could be easily shared, to house the prototype 
 
 Prototype can be accessed here: https://anisa9.github.io/
 
-The prototype code can be found in the repository [here](https://github.com/anisa9/foodwaste-project/tree/master/Proof%20of%20Concept%20Prototype) 
+The prototype code can be found in the repository [here](https://github.com/anisa9/foodwaste-project/tree/master/Proof%20of%20Concept%20Prototype/FridgePrint) 
 
 ## Instructions
 
