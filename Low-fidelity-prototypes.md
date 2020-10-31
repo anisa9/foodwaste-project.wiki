@@ -41,7 +41,7 @@ Think aloud was selected as:
 
 Link to Paper Prototype: https://www.figma.com/file/oo8ywaH1suHtHRZZja6lxm/DECO3500-Paper-Prototype-2?node-id=0%3A1
 
-Link to Testing Protocol: https://github.com/anisa9/foodwaste-project/blob/master/Low-Fidelity%20Prototypes/Paper%20Prototype%202%20Evaluation%20Protocol.pdf
+Testing protocol can be found [here](https://github.com/anisa9/foodwaste-project/blob/master/Low-Fidelity%20Prototypes/Paper%20Prototype%202%20Evaluation%20Protocol.pdf)
 
 ![prototype in use image](https://github.com/anisa9/foodwaste-project/blob/master/Low-Fidelity%20Prototypes/Paper%20Prototype%202%20-%20in%20use.png)
 
@@ -73,8 +73,7 @@ It was again mentioned in this round, to continue to focus on a simple interface
 Insights gathered from the evaluation established that students are busy and may forget to verbally say to each other - so by putting a device that manages this, it's provides a better way of communication because as humans we can forget. The testing indicated that the concept has the potential to fill a void and need to save waste through management of housemate food practices.
 
 
-Link to evaluation results: https://github.com/anisa9/foodwaste-project/blob/master/Low-Fidelity%20Prototypes/Paper%20Prototype%202%20Evaluation%20Results.pdf
-
+Evaluation results can be found [here](https://github.com/anisa9/foodwaste-project/blob/master/Low-Fidelity%20Prototypes/Paper%20Prototype%202%20Evaluation%20Results.pdf)
 ### Changes to be made in response
 
 
