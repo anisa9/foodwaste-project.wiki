@@ -140,3 +140,8 @@ However, the fridge device is still key to the interaction, as housemates do not
 ## FridgePrint Task Flows
 
 ![](https://github.com/anisa9/foodwaste-project/blob/master/Proof%20of%20Concept%20Prototype/prototype%20task%20flows.png)
+
+
+## Prototype Limitations
+
+The proof-of-concept prototype implements interactivity and functionality to demonstrate the core social and mobile concepts of FridgePrint. Some elements are limited and simulated (such as adding leftovers, can only add a selected few) due to time constraints for development. 
