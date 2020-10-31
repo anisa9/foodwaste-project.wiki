@@ -4,7 +4,7 @@ The following summarises and collates the justification of the elements of Fridg
 
 ![](https://github.com/anisa9/foodwaste-project/blob/master/Documentation%20Resources/pitch%20storyboard.png)
 
-_ Scenario of Use_
+_Scenario of Use_
 
 
 
