@@ -109,6 +109,9 @@ From the previous prototype evaluations and additional research, I created a [hi
 Final user testing on this prototype raised minor issues like labelling that needed to be addressed.
 
 ## Proof-of-Concept Prototype
+
+After several rounds of iterations, FridgePrint was produced. 
+
 ![](https://github.com/anisa9/foodwaste-project/blob/master/Documentation%20Resources/proof-of-concept-screens.png)
 
 ![](https://github.com/anisa9/foodwaste-project/blob/master/Documentation%20Resources/form.png)
